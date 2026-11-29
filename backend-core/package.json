@@ -27,7 +27,7 @@
     "prisma:migrate": "prisma migrate dev",
     "prisma:studio": "prisma studio",
     "prisma:seed": "ts-node prisma/seed.ts",
-    "prisma:seed:grammar": "ts-node prisma/seed-grammar.ts",
+    "prisma:seed:grammar": "ts-node --transpile-only prisma/seed-grammar.ts",
     "prisma:seed:test": "ts-node prisma/seed-test.ts"
   },
   "dependencies": {
