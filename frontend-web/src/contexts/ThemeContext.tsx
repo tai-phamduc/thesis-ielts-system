@@ -35,7 +35,7 @@ export function ThemeProvider({ children }: { children: ReactNode }) {
 
   // Initialise from localStorage on mount
   useEffect(() => {
-    const stored = (localStorage.getItem(STORAGE_KEY) as Theme) || 'system';
+    const stored = (localStorage.getItem(STORAGE_KEY) as Theme) || 'light';
     setThemeState(stored);
     const resolved = stored === 'system' ? getSystemTheme() : stored;
     setResolvedTheme(resolved);
